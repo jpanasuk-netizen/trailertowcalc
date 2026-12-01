@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Size Hitch for a Silverado 1500? Ratings and WD Rule</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://trailertowcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://trailertowcalc.com/assets/og-image.png">
+<meta name="twitter:title" content="What Size Hitch for a Silverado 1500? Ratings and WD Rule">
+<meta name="twitter:description" content="Chevrolet lists Silverado 1500 max trailering from 8,700 to 13,300 lb, and GM requires weight distribution above 7,000 lb. Check your trailer free.">
+<meta name="description" content="Chevrolet lists Silverado 1500 max trailering from 8,700 to 13,300 lb, and GM requires weight distribution above 7,000 lb. Check your trailer free.">
+<link rel="canonical" href="https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="What Size Hitch for a Silverado 1500? Ratings and WD Rule">
+<meta property="og:description" content="Chevrolet lists Silverado 1500 max trailering from 8,700 to 13,300 lb, and GM requires weight distribution above 7,000 lb. Check your trailer free.">
+<meta property="og:url" content="https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Size Hitch for a Silverado 1500?",
+  "description": "Chevrolet lists Silverado 1500 max trailering from 8,700 to 13,300 lb, and GM requires weight distribution above 7,000 lb. Check your trailer free.",
+  "url": "https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://trailertowcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TrailerTowCalc",
+    "url": "https://trailertowcalc.com/"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://trailertowcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What size hitch for Silverado 1500",
+      "item": "https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-head">
+  <a class="brand" href="index.html">TrailerTowCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculators</a>
+    <a href="what-size-hitch-for-my-trailer.html">Hitch size</a>
+    <a href="towing-capacity-explained.html">Tow ratings explained</a>
+    <a href="tongue-weight-guide.html">Tongue weight guide</a>
+    <a href="best-hitches-weight-distribution.html">Hitch picks</a>
+  </nav>
+</header>
+
+<main>
+<h1>What Size Hitch for a Silverado 1500?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 1, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> What size hitch a Silverado 1500 needs depends on your trailer's weight: <a href="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/trucks/trailering-and-towing/2026_Silverado_1500_Max.pdf">Chevrolet's 2026 max trailering table</a> runs from 8,700 to 13,300 lb by engine and cab. <a href="https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/26_MUL_Silverado_Sierra_Sierra_Denali_1500_Trailer_Towing_SUP_en_US_U_19437190A_2025JUN06.pdf">GM's 2026 trailering supplement</a> calls a weight-distributing hitch optional up to 7,000 lb, required above it, and sets tongue weight at 10–15% of loaded trailer weight.</div>
+
+<h2>Silverado trailer checker</h2>
+<p>Enter the loaded trailer weight and the maximum trailer rating from your truck's own Trailering Information Label (GM puts the label on the driver side of the vehicle). The checker says whether GM calls weight distribution optional or required, shows the 10–15% tongue range in pounds, and compares the trailer with your label. It does not pick a hitch brand or class for your truck.</p>
+<div class="card">
+<div class="field"><label for="svW">Loaded trailer weight (lbs)</label> <input id="svW" type="number" value="7500" min="1"></div>
+<div class="field"><label for="svL">Max trailer rating on your Trailering Information Label (lbs)</label> <input id="svL" type="number" min="1" placeholder="from your label"></div>
+<div id="svO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var W = document.getElementById("svW"), L = document.getElementById("svL"), out = document.getElementById("svO");
+  function f(n) { return Math.round(n).toLocaleString("en-US"); }
+  function u() {
+    var w = parseFloat(W.value), l = parseFloat(L.value), s = "";
+    if (!(w > 0)) { out.innerHTML = "<p>Enter the loaded trailer weight.</p>"; return; }
+    s += "<p><strong>Weight-distributing hitch: " + (w > 7000 ? "required" : "optional") + "</strong>. GM's 1500 table: optional up to 7,000 lb, required over 7,000 lb, hitch distribution 50%.</p>";
+    s += "<p>Tongue weight at 10–15%: " + f(w * 0.10) + " to " + f(w * 0.15) + " lbs.</p>";
+    if (l > 0) s += "<p><strong>" + (w <= l ? "Inside" : "Over") + " your label:</strong> " + f(w) + " lbs against " + f(l) + " lbs" + (w <= l ? " (" + f(l - w) + " lbs to spare)." : " (" + f(w - l) + " lbs over).") + "</p>";
+    else s += "<p>Enter the maximum trailer rating from your Trailering Information Label to compare.</p>";
+    s += "<p class=\"small\">For context, Chevrolet's 2026 Silverado 1500 max trailering table runs from 8,700 to 13,300 lb, and Chevrolet says those ratings are “intended for comparison purposes only.” Your label governs.</p>";
+    out.innerHTML = s;
+  }
+  [W, L].forEach(function (e) { e.addEventListener("input", u); }); u();
+})();
+</script>
+
+<h2>What GM's 2026 supplement says</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Trailer weight (1500 series)</th><th>Weight-distributing hitch</th><th class="num">Hitch distribution</th></tr>
+<tr><td>Up to 7,000 lb</td><td>Optional</td><td class="num">50%</td></tr>
+<tr><td>Over 7,000 lb</td><td>Required</td><td class="num">50%</td></tr>
+</table></div>
+<p>GM also says the trailer tongue weight should be 10–15% of the total loaded trailer weight for a conventional trailer, and that a conventional trailer hitch is “generally rated Class 2, 3, 4, or 5.” The maximum rating for your truck is the value on its Trailering Information Label.</p>
+<p class="small">Source: <a href="https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/26_MUL_Silverado_Sierra_Sierra_Denali_1500_Trailer_Towing_SUP_en_US_U_19437190A_2025JUN06.pdf">GM 2026 Silverado/Sierra/Sierra Denali 1500 Trailer Towing Supplement</a>, read December 1, 2026.</p>
+
+<h2>Chevrolet's max trailering range</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Engine (2026 Silverado 1500)</th><th class="num">Lowest to highest max trailering in Chevrolet's table</th></tr>
+<tr><td>2.7L Turbo</td><td class="num">8,900 to 9,500 lbs</td></tr>
+<tr><td>5.3L V8</td><td class="num">9,200 to 11,400 lbs</td></tr>
+<tr><td>6.2L V8</td><td class="num">9,100 to 13,200 lbs</td></tr>
+<tr><td>6.2L V8 (ZR2)</td><td class="num">8,800 lbs</td></tr>
+<tr><td>Duramax 3.0L I-6</td><td class="num">9,000 to 13,300 lbs</td></tr>
+<tr><td>Duramax 3.0L I-6 (ZR2)</td><td class="num">8,700 lbs</td></tr>
+</table></div>
+<p class="small">Ranges are the lowest and highest cells Chevrolet prints for each engine across cab, bed, drive and GCWR in its 2026 Silverado 1500 Max Trailering table, read December 1, 2026. Some rows require the Max Trailering Package. Chevrolet: the ratings are “intended for comparison purposes only.”</p>
+
+<h2>Picking the hitch</h2>
+<p>Compare it with other trucks in the <a href="2026-truck-towing-capacity-chart.html">2026 truck towing capacity chart</a>. Near the 7,000 lb line? See <a href="what-size-hitch-for-a-7000-lb-trailer.html">what size hitch for a 7,000 lb trailer</a>. Choosing a weight distribution setup? Read the <a href="best-hitches-weight-distribution.html">best weight distribution hitches</a>. Check your tongue weight with the <a href="tongue-weight-guide.html">tongue weight guide</a>. Weigh the loaded rig first with <a href="how-to-weigh-truck-and-trailer.html">how to weigh a truck and trailer</a>.</p>
+
+<h2>Limits</h2>
+<p>This page does not state a receiver size for the Silverado 1500, because the GM and Chevrolet documents read for it do not print one. Read the label on your own hitch and truck. Payload, GCWR and axle ratings can be lower limits than the trailer rating.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>GM, 2026 Silverado/Sierra/Sierra Denali 1500 Trailer Towing Supplement. <a href="https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/26_MUL_Silverado_Sierra_Sierra_Denali_1500_Trailer_Towing_SUP_en_US_U_19437190A_2025JUN06.pdf">https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/26_MUL_Silverado_Sierra_Sierra_Denali_1500_Trailer_Towing_SUP_en_US_U_19437190A_2025JUN06.pdf</a>. Read December 1, 2026.</li>
+<li>Chevrolet, 2026 Silverado 1500 Max Trailering. <a href="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/trucks/trailering-and-towing/2026_Silverado_1500_Max.pdf">https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/trucks/trailering-and-towing/2026_Silverado_1500_Max.pdf</a>. Read December 1, 2026.</li>
+</ul>
+</main>
+
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+
+<script src="assets/app.js" defer></script>
+
+<nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
+<strong>More free calculators:</strong><br>
+  <a href="/best-hitches-weight-distribution.html">Best Hitches &amp; Weight-Distribution Setups, Ranked by the Math (2026)</a>
+  <a href="/how-much-tongue-weight-is-safe.html">How Much Tongue Weight Is Safe? 10–15% Math and How to Measure (2026)</a>
+  <a href="/index.html">Trailer Tow Calculator [Free] | TrailerTowCalc</a>
+  <a href="/magnet.html">Free Towing Pocket Card</a>
+  <a href="/tongue-weight-guide.html">Tongue Weight: The 10–15% Rule and How to Measure It (2026)</a>
+  <a href="/topics.html">Topic map</a>
+  <a href="/towing-capacity-explained.html">Towing Capacity Explained: Tow Rating vs GCWR vs Payload (2026)</a>
+  <a href="/what-size-hitch-for-my-trailer.html">What Size Hitch Do I Need for My Trailer? Class Chart + Math (2026)</a>
+</nav>
+
+</body>
+</html>

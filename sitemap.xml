@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://trailertowcalc.com/</loc><lastmod>2026-11-24</lastmod>
+    <loc>https://trailertowcalc.com/</loc><lastmod>2026-12-01</lastmod>
     <image:image><image:loc>https://trailertowcalc.com/assets/img/four-ratings-flow.svg</image:loc></image:image>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -13,13 +13,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/tongue-weight-guide.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/tongue-weight-guide.html</loc><lastmod>2026-12-01</lastmod>
     <image:image><image:loc>https://trailertowcalc.com/assets/img/tongue-weight-band-5000.svg</image:loc></image:image>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/best-hitches-weight-distribution.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/best-hitches-weight-distribution.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -40,7 +40,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/topics.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/topics.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -60,7 +60,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/what-size-hitch-for-a-5000-lb-trailer.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/what-size-hitch-for-a-5000-lb-trailer.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -70,7 +70,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/what-size-hitch-for-a-7000-lb-trailer.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/what-size-hitch-for-a-7000-lb-trailer.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -85,12 +85,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/what-size-hitch-for-a-12000-lb-trailer.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/what-size-hitch-for-a-12000-lb-trailer.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/what-size-hitch-for-a-15000-lb-trailer.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/what-size-hitch-for-a-15000-lb-trailer.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -110,7 +110,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/what-size-ball-for-a-gooseneck-trailer.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/what-size-ball-for-a-gooseneck-trailer.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -150,7 +150,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/fifth-wheel-hitches.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/fifth-wheel-hitches.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -176,7 +176,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://trailertowcalc.com/2026-truck-towing-capacity-chart.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://trailertowcalc.com/2026-truck-towing-capacity-chart.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -265,6 +265,18 @@
   <url>
     <loc>https://trailertowcalc.com/best-hitch-for-ford-f250.html</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trailertowcalc.com/best-hitch-for-ford-f350.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -32,6 +32,8 @@
 - [Best Hitch for a Subaru Forester (1,500 lb, Wilderness 3,500 lb)](https://trailertowcalc.com/best-hitch-for-subaru-forester.html): Subaru rates most 2026 Foresters at 1,500 lbs and the Wilderness at 3,500 lbs. Do not use a weight-distributing hitch. Class 2 covers the Wilderness.
 - [Best Hitch for Toyota RAV4: 2026 Tow Ratings and Hitch Class](https://trailertowcalc.com/best-hitch-for-toyota-rav4.html): RAV4 hitch: Toyota lists the 2026 RAV4 at 1,750 lb on the LE and 3,500 lb on the AWD XLE Premium and Woodland. CURT's Class 2 is rated to 3,500 lb.
 - [Best Hitch for Toyota Sienna: 3,500 lb Rating and Hitch Class](https://trailertowcalc.com/best-hitch-for-toyota-sienna.html): Best hitch for a Toyota Sienna: Toyota lists up to 3,500 lb of towing for the 2026 Sienna. CURT's Class 2 is rated to 3,500 lb with 350 lb of tongue weight.
+- [Best Hitch for a Ford F-350: Receiver Ratings, SRW and DRW](https://trailertowcalc.com/best-hitch-for-ford-f350.html): Ford's 2027 Super Duty guide rates the F-350 receiver at 25,000 lb / 2,500 lb tongue (SRW), 28,000 lb / 2,800 lb (DRW) and 18,200 lb (Tremor). 2.5-inch standard; one DRW H.O. diesel crew cab gets 3-inch.
+- [What Size Hitch for a Silverado 1500? Ratings and WD Rule](https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html): Chevrolet's 2026 table runs 8,700 to 13,300 lb; GM calls a weight-distributing hitch optional up to 7,000 lb and required above, with 10–15% tongue weight.
 
 ## Site info
 - [About & how this site is built](https://trailertowcalc.com/about.html): TrailerTowCalc is built by Jeremy Panasuk in New Auburn, Wisconsin. Calculators drafted with AI from published sources, funded by Amazon affiliate links.
