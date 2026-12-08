@@ -34,6 +34,8 @@
 - [Best Hitch for Toyota Sienna: 3,500 lb Rating and Hitch Class](https://trailertowcalc.com/best-hitch-for-toyota-sienna.html): Best hitch for a Toyota Sienna: Toyota lists up to 3,500 lb of towing for the 2026 Sienna. CURT's Class 2 is rated to 3,500 lb with 350 lb of tongue weight.
 - [Best Hitch for a Ford F-350: Receiver Ratings, SRW and DRW](https://trailertowcalc.com/best-hitch-for-ford-f350.html): Ford's 2027 Super Duty guide rates the F-350 receiver at 25,000 lb / 2,500 lb tongue (SRW), 28,000 lb / 2,800 lb (DRW) and 18,200 lb (Tremor). 2.5-inch standard; one DRW H.O. diesel crew cab gets 3-inch.
 - [What Size Hitch for a Silverado 1500? Ratings and WD Rule](https://trailertowcalc.com/what-size-hitch-for-silverado-1500.html): Chevrolet's 2026 table runs 8,700 to 13,300 lb; GM calls a weight-distributing hitch optional up to 7,000 lb and required above, with 10–15% tongue weight.
+- [What Size Hitch for a Silverado 2500? 2-1/2" Receiver](https://trailertowcalc.com/what-size-hitch-for-silverado-2500.html): GM's 2026 HD supplement: 2-1/2 in. square receiver with a 2 in. adapter; weight distribution optional up to 20,000 lb (required with OOR/MT tires over 10,000 lb); Chevrolet max conventional 14,500 to 20,000 lb
+- [What Size Hitch for a Subaru Outback? 2-Inch Receiver](https://trailertowcalc.com/what-size-hitch-for-subaru-outback.html): Subaru's 2026 Outback hitch: 2-inch receiver, 3,500 lb towing / 350 lb tongue (Wilderness, XT), 2,700 / 270 lb (Premium, Limited, Touring)
 
 ## Site info
 - [About & how this site is built](https://trailertowcalc.com/about.html): TrailerTowCalc is built by Jeremy Panasuk in New Auburn, Wisconsin. Calculators drafted with AI from published sources, funded by Amazon affiliate links.

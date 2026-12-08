@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Size Hitch for a Subaru Outback? 2-Inch Receiver</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://trailertowcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://trailertowcalc.com/assets/og-image.png">
+<meta name="twitter:title" content="What Size Hitch for a Subaru Outback? 2-Inch Receiver">
+<meta name="twitter:description" content="Subaru&#x27;s 2026 Outback accessories brochure lists a 2-inch receiver: 3,500 lbs towing for Wilderness and XT, 2,700 lbs for Premium, Limited and Touring.">
+<meta name="description" content="Subaru&#x27;s 2026 Outback accessories brochure lists a 2-inch receiver: 3,500 lbs towing for Wilderness and XT, 2,700 lbs for Premium, Limited and Touring.">
+<link rel="canonical" href="https://trailertowcalc.com/what-size-hitch-for-subaru-outback.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="What Size Hitch for a Subaru Outback? 2-Inch Receiver">
+<meta property="og:description" content="Subaru&#x27;s 2026 Outback accessories brochure lists a 2-inch receiver: 3,500 lbs towing for Wilderness and XT, 2,700 lbs for Premium, Limited and Touring.">
+<meta property="og:url" content="https://trailertowcalc.com/what-size-hitch-for-subaru-outback.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Size Hitch for a Subaru Outback?",
+  "description": "Subaru's 2026 Outback accessories brochure lists a 2-inch receiver: 3,500 lbs towing for Wilderness and XT, 2,700 lbs for Premium, Limited and Touring.",
+  "url": "https://trailertowcalc.com/what-size-hitch-for-subaru-outback.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://trailertowcalc.com/what-size-hitch-for-subaru-outback.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://trailertowcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TrailerTowCalc",
+    "url": "https://trailertowcalc.com/"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://trailertowcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What size hitch for Subaru Outback",
+      "item": "https://trailertowcalc.com/what-size-hitch-for-subaru-outback.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-head">
+  <a class="brand" href="index.html">TrailerTowCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculators</a>
+    <a href="what-size-hitch-for-my-trailer.html">Hitch size</a>
+    <a href="towing-capacity-explained.html">Tow ratings explained</a>
+    <a href="tongue-weight-guide.html">Tongue weight guide</a>
+    <a href="best-hitches-weight-distribution.html">Hitch picks</a>
+  </nav>
+</header>
+
+<main>
+<h1>What Size Hitch for a Subaru Outback?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 8, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> What size hitch for a Subaru Outback? <a href="https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2026/2026_Outback_Accessories_Brochure_052926.pdf">Subaru's 2026 Outback accessories brochure</a> lists a heavy-duty 2-inch receiver rated at 3,500 lbs towing and 350 lbs tongue weight for the Wilderness and XT trims, and 2,700 lbs towing and 270 lbs tongue weight for the Premium, Limited and Touring trims.</div>
+
+<h2>Outback trim checker</h2>
+<p>Pick your trim and enter the loaded trailer weight and its tongue weight. The checker shows the Genuine Subaru Trailer Hitch rating Subaru lists for that trim and flags a trailer or tongue weight over it.</p>
+<div class="card">
+<div class="field"><label for="obT">Trim</label><select id="obT"><option value="w">Wilderness or XT</option><option value="p" selected>Premium, Limited or Touring</option></select></div>
+<div class="field"><label for="obW">Loaded trailer weight (lbs)</label> <input id="obW" type="number" value="2500" min="1"></div>
+<div class="field"><label for="obG">Tongue weight (lbs)</label> <input id="obG" type="number" value="250" min="0"></div>
+<div id="obO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var R = {w: {n: "Wilderness and XT", t: 3500, g: 350}, p: {n: "Premium, Limited and Touring", t: 2700, g: 270}};
+  var Tm = document.getElementById("obT"), W = document.getElementById("obW"), G = document.getElementById("obG"), out = document.getElementById("obO");
+  function f(n) { return Math.round(n).toLocaleString("en-US"); }
+  function u() {
+    var r = R[Tm.value], w = parseFloat(W.value), g = parseFloat(G.value), s = "";
+    s += "<p class=\"big\">2-inch receiver: " + f(r.t) + " lbs towing, " + f(r.g) + " lbs tongue</p><p>Subaru's rating for the " + r.n + " trims.</p>";
+    if (w > 0) s += "<p><strong>Trailer " + (w <= r.t ? "inside" : "over") + " the rating:</strong> " + f(w) + " lbs against " + f(r.t) + " lbs" + (w <= r.t ? "." : " (" + f(w - r.t) + " lbs over).") + "</p>";
+    if (g >= 0 && G.value !== "") s += "<p><strong>Tongue " + (g <= r.g ? "inside" : "over") + " the rating:</strong> " + f(g) + " lbs against " + f(r.g) + " lbs" + (g <= r.g ? "." : " (" + f(g - r.g) + " lbs over).") + "</p>";
+    s += "<p class=\"small\">Subaru: the hitch “requires wiring harness (sold separately) for proper operation and safety compliance.”</p>";
+    out.innerHTML = s;
+  }
+  Tm.addEventListener("change", u); [W, G].forEach(function (e) { e.addEventListener("input", u); }); u();
+})();
+</script>
+
+<h2>2026 Outback hitch ratings by trim</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Trim</th><th>Receiver</th><th class="num">Towing capacity</th><th class="num">Tongue weight</th></tr>
+<tr><td>Wilderness, XT</td><td>2 in.</td><td class="num">3,500 lbs</td><td class="num">350 lbs</td></tr>
+<tr><td>Premium, Limited, Touring</td><td>2 in.</td><td class="num">2,700 lbs</td><td class="num">270 lbs</td></tr>
+</table></div>
+<p>Subaru says its hitches are “engineered and crash tested to meet the same rigorous safety standards as the rest of the Outback.” The brochure lists the Trailer Hitch as L101SAR001 and the Trailer Hitch Harness as H771SAR000; the harness has a 7/4 pin combo connector and a pigtail for prewired trailer brakes.</p>
+<p class="small">Source: <a href="https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2026/2026_Outback_Accessories_Brochure_052926.pdf">Subaru, 2026 Outback Accessories brochure</a>, read December 8, 2026.</p>
+
+<h2>Related hitch pages</h2>
+<p>Compare Subaru's other SUV on the <a href="best-hitch-for-subaru-forester.html">best hitch for a Subaru Forester</a> page. See receiver and ball ratings in the <a href="hitch-class-and-ball-ratings-data.html">hitch class and ball ratings data</a>. Not sure which hitch fits your trailer? Start with <a href="what-size-hitch-for-my-trailer.html">what size hitch for my trailer</a>.</p>
+<p>Check tongue load with <a href="how-much-tongue-weight-is-safe.html">how much tongue weight is safe</a>. Another small SUV: <a href="best-hitch-for-toyota-rav4.html">best hitch for a Toyota RAV4</a>.</p>
+
+<h2>Limits</h2>
+<p>These are the ratings Subaru prints for its Genuine Trailer Hitch in the 2026 Outback accessories brochure. Your owner's manual and the vehicle's own labels govern. This page does not rate aftermarket hitches.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Subaru, 2026 Outback Accessories brochure. <a href="https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2026/2026_Outback_Accessories_Brochure_052926.pdf">https://www.subaru.com/content/dam/subaru/downloads/pdf/brochures/2026/2026_Outback_Accessories_Brochure_052926.pdf</a>. Read December 8, 2026.</li>
+</ul>
+</main>
+
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+
+<script src="assets/app.js" defer></script>
+
+<nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
+<strong>More free calculators:</strong><br>
+  <a href="/best-hitches-weight-distribution.html">Best Hitches &amp; Weight-Distribution Setups, Ranked by the Math (2026)</a>
+  <a href="/how-much-tongue-weight-is-safe.html">How Much Tongue Weight Is Safe? 10–15% Math and How to Measure (2026)</a>
+  <a href="/index.html">Trailer Tow Calculator [Free] | TrailerTowCalc</a>
+  <a href="/magnet.html">Free Towing Pocket Card</a>
+  <a href="/tongue-weight-guide.html">Tongue Weight: The 10–15% Rule and How to Measure It (2026)</a>
+  <a href="/topics.html">Topic map</a>
+  <a href="/towing-capacity-explained.html">Towing Capacity Explained: Tow Rating vs GCWR vs Payload (2026)</a>
+  <a href="/what-size-hitch-for-my-trailer.html">What Size Hitch Do I Need for My Trailer? Class Chart + Math (2026)</a>
+</nav>
+
+</body>
+</html>
