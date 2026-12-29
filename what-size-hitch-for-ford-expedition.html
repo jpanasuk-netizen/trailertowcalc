@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Size Hitch Does a Ford Expedition Have? Class IV</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://trailertowcalc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://trailertowcalc.com/assets/og-image.png">
+<meta name="twitter:title" content="What Size Hitch Does a Ford Expedition Have? Class IV">
+<meta name="twitter:description" content="What size hitch does a Ford Expedition have? Ford&#x27;s 2025 guide lists a Class IV receiver: 7,000 lb weight-carrying, up to 9,600 lb with WD.">
+<meta name="description" content="What size hitch does a Ford Expedition have? Ford&#x27;s 2025 guide lists a Class IV receiver: 7,000 lb weight-carrying, up to 9,600 lb with WD.">
+<link rel="canonical" href="https://trailertowcalc.com/what-size-hitch-for-ford-expedition.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="What Size Hitch Does a Ford Expedition Have? Class IV">
+<meta property="og:description" content="What size hitch does a Ford Expedition have? Ford&#x27;s 2025 guide lists a Class IV receiver: 7,000 lb weight-carrying, up to 9,600 lb with WD.">
+<meta property="og:url" content="https://trailertowcalc.com/what-size-hitch-for-ford-expedition.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Size Hitch Does a Ford Expedition Have?",
+  "description": "What size hitch does a Ford Expedition have? Ford's 2025 guide lists a Class IV receiver: 7,000 lb weight-carrying, up to 9,600 lb with WD.",
+  "url": "https://trailertowcalc.com/what-size-hitch-for-ford-expedition.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://trailertowcalc.com/what-size-hitch-for-ford-expedition.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://trailertowcalc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "TrailerTowCalc",
+    "url": "https://trailertowcalc.com/"
+  },
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://trailertowcalc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What Size Hitch Does a Ford Expedition Have?",
+      "item": "https://trailertowcalc.com/what-size-hitch-for-ford-expedition.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-head">
+  <a class="brand" href="index.html">TrailerTowCalc</a>
+  <nav aria-label="Site">
+    <a href="index.html#calc">Calculators</a>
+    <a href="what-size-hitch-for-my-trailer.html">Hitch size</a>
+    <a href="towing-capacity-explained.html">Tow ratings explained</a>
+    <a href="tongue-weight-guide.html">Tongue weight guide</a>
+    <a href="best-hitches-weight-distribution.html">Hitch picks</a>
+  </nav>
+</header>
+
+<main>
+<h1>What Size Hitch Does a Ford Expedition Have?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 29, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> What size hitch does a Ford Expedition have? Ford's 2025 towing guide lists a factory-installed Class IV hitch receiver. It is rated 7,000 lb weight-carrying with 700 lb tongue load, and 9,600 lb (Expedition) or 9,000 lb (Expedition MAX) weight-distributing. Ford says trailers over 7,000 lb need an aftermarket weight-distributing hitch.</div>
+<h2>Expedition hitch checker</h2>
+<p>Pick Expedition (SWB) or Expedition MAX (LWB), then enter the loaded trailer weight and the tongue weight. The checker compares them with the hitch-receiver ratings in <a href="https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2025-Ford-Expedition-Towing-Guide.pdf">Ford's 2025 Expedition Towing Guide</a>.</p>
+<div class="card">
+<div class="field"><label for="feM">2025 model</label> <select id="feM"><option value="swb" selected>Expedition (SWB)</option><option value="lwb">Expedition MAX (LWB)</option></select></div>
+<div class="field"><label for="feW">Loaded trailer weight (lb)</label> <input id="feW" type="number" min="0" step="any" inputmode="decimal"></div>
+<div class="field"><label for="feT">Tongue weight (lb)</label> <input id="feT" type="number" min="0" step="any" inputmode="decimal"></div>
+<div class="ans" id="calcOut" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var M=document.getElementById("feM"),W=document.getElementById("feW"),T=document.getElementById("feT"),out=document.getElementById("calcOut");
+  function f(n){return (Math.round(n*10)/10).toLocaleString("en-US");}
+  function u(){
+    var max=M.value==="lwb";
+    var wc=7000, wct=700, wd=max?9000:9600, wdt=max?900:960;
+    var name=max?"Expedition MAX (LWB)":"Expedition (SWB)";
+    var s="<p class=\"big\">2025 "+name+": Class IV receiver</p>";
+    s+="<p>2025 Ford ratings: weight-carrying "+f(wc)+" lb trailer / "+f(wct)+" lb tongue; weight-distributing "+f(wd)+" lb trailer / "+f(wdt)+" lb tongue.</p>";
+    if(W.value.trim()===""&&T.value.trim()===""){
+      out.innerHTML=s+"<p>Enter loaded trailer weight and tongue weight to check them.</p><p>The vehicle's own maximum trailer rating still sets the limit.</p>";return;
+    }
+    var w=W.value.trim()===""?NaN:Number(W.value),t=T.value.trim()===""?NaN:Number(T.value);
+    if(!(w>0)||!isFinite(w)||!(t>=0)||!isFinite(t)||T.value.trim()===""){
+      out.innerHTML=s+"<p>Enter a loaded trailer weight greater than zero and a tongue weight of zero or more.</p>";return;
+    }
+    if(w>wd||t>wdt){
+      var over=[];
+      if(w>wd)over.push("loaded trailer weight is above "+f(wd)+" lb");
+      if(t>wdt)over.push("tongue weight is above "+f(wdt)+" lb");
+      s+="<p><strong>Above the 2025 weight-distributing rating:</strong> "+over.join("; ")+".</p>";
+    }else if(w>7000){
+      s+="<p><strong>Within the 2025 weight-distributing ratings.</strong></p>";
+    }else if(t>wct){
+      s+="<p><strong>Tongue weight is above the 2025 weight-carrying limit of 700 lb.</strong> The entered weights are within the 2025 weight-distributing ratings.</p>";
+    }else{
+      s+="<p><strong>Within the 2025 weight-carrying receiver ratings.</strong></p>";
+    }
+    if(w>7000)s+="<p>Ford's 2025 guide says trailers over 7,000 lb require an aftermarket weight-distributing hitch.</p>";
+    s+="<p>Ford's 2025 guide says trailer tongue load should be 10% of the total loaded trailer weight. 10% of "+f(w)+" lb = "+f(w*.1)+" lb (derived). Entered tongue weight: "+f(t)+" lb.</p>";
+    s+="<p>The vehicle's own maximum trailer rating still sets the limit.</p>";
+    out.innerHTML=s;
+  }
+  M.addEventListener("change",u);W.addEventListener("input",u);T.addEventListener("input",u);u();
+})();
+</script>
+
+<h2>2025 Ford Expedition hitch-receiver ratings</h2>
+<div class="tbl-wrap"><table>
+<tr><th>2025 model</th><th>Weight-carrying trailer</th><th>Weight-carrying tongue</th><th>Weight-distributing trailer</th><th>Weight-distributing tongue</th></tr>
+<tr><td>2025 Expedition (SWB)</td><td>7,000 lb</td><td>700 lb</td><td>9,600 lb</td><td>960 lb</td></tr>
+<tr><td>2025 Expedition MAX (LWB)</td><td>7,000 lb</td><td>700 lb</td><td>9,000 lb</td><td>900 lb</td></tr>
+</table></div>
+<p class="small">Source: Ford, 2025 Ford Expedition Towing Guide. Ford says these capacities are also shown on a label affixed to each receiver.</p>
+<p>For trailers over 7,000 lb, Ford's 2025 guide requires an aftermarket weight-distributing hitch. Ford also says trailer tongue load weight should be 10% of the total loaded trailer weight, and that the vehicle's payload must accommodate the tongue load, passengers and cargo.</p>
+
+<h2>The vehicle's limit still applies</h2>
+<p>Ford warns that the maximum weight capacities of the hitch receivers may exceed the maximum loaded trailer weight for the vehicle. Check the trailer towing selector in Ford's 2025 guide for your engine, axle and drive configuration, and use the lower of the vehicle and receiver limits.</p>
+
+<h2>2024 and 2025 ratings differ</h2>
+<p>Do not carry the 2025 figures over to another model year. Ford's 2024 guide lists a 2024 Expedition (SWB) at 6,000 lb with 600 lb tongue weight-carrying, and 9,300 lb with 930 lb tongue weight-distributing. The 2025 Expedition (SWB) is listed at 7,000 lb with 700 lb tongue weight-carrying, and 9,600 lb with 960 lb tongue weight-distributing.</p>
+
+<h2>Limits</h2>
+<p>The checker uses the 2025 receiver ratings only. Check the label on your own receiver, your vehicle's towing guide and the ratings of the ball mount and ball before towing.</p>
+
+<h2>Related pages</h2>
+<p>Another SUV with a factory receiver is on <a href="/what-size-hitch-for-jeep-grand-cherokee.html">what size hitch for a Jeep Grand Cherokee</a>.</p>
+<p>Over 7,000 lb, compare <a href="/best-hitches-weight-distribution.html">weight distribution hitches</a>.</p>
+<p>Class ratings are on the <a href="/hitch-class-and-ball-ratings-data.html">hitch class and ball ratings data</a>.</p>
+<p>Check the 10% figure with <a href="/how-much-tongue-weight-is-safe.html">how much tongue weight is safe</a>.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Ford, 2025 Ford Expedition Towing Guide. <a href="https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2025-Ford-Expedition-Towing-Guide.pdf">https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2025-Ford-Expedition-Towing-Guide.pdf</a>. Read December 29, 2026.</li>
+<li>Ford, 2024 Ford Expedition Towing Guide (year comparison only). <a href="https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2024-Ford-Expedition-Towing-Guide.pdf">https://www.ford.com/content/dam/brand_ford/en_us/brand/towing/pdf/2024-Ford-Expedition-Towing-Guide.pdf</a>. Read December 29, 2026.</li>
+</ul>
+</main>
+
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+
+<script src="assets/app.js" defer></script>
+
+<nav class="seo-nav" aria-label="Related calculators" style="margin-top:2rem;padding:1rem;border-top:1px solid #ccc;font-size:.9rem">
+<strong>More free calculators:</strong><br>
+  <a href="/best-hitches-weight-distribution.html">Best Hitches &amp; Weight-Distribution Setups, Ranked by the Math (2026)</a>
+  <a href="/how-much-tongue-weight-is-safe.html">How Much Tongue Weight Is Safe? 10–15% Math and How to Measure (2026)</a>
+  <a href="/index.html">Trailer Tow Calculator [Free] | TrailerTowCalc</a>
+  <a href="/magnet.html">Free Towing Pocket Card</a>
+  <a href="/tongue-weight-guide.html">Tongue Weight: The 10–15% Rule and How to Measure It (2026)</a>
+  <a href="/topics.html">Topic map</a>
+  <a href="/towing-capacity-explained.html">Towing Capacity Explained: Tow Rating vs GCWR vs Payload (2026)</a>
+  <a href="/what-size-hitch-for-my-trailer.html">What Size Hitch Do I Need for My Trailer? Class Chart + Math (2026)</a>
+</nav>
+
+</body>
+</html>
